@@ -1,0 +1,43 @@
+[0.062s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/dxl_test -- -j4 -l4
+[0.372s] [ 50%] [32mBuilding CXX object CMakeFiles/test_motors.dir/src/test_motors.cpp.o[0m
+[9.784s] In file included from [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/src/test_motors.cpp:2[m[K:
+[9.785s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In constructor ‘[01m[KXL330Driver::[01;32m[KXL330Driver[m[K(std::string)[m[K’:
+[9.786s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:26:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdevice_name[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.786s]    26 |         XL330Driver([01;35m[Kstd::string device_name[m[K){
+[9.788s]       |                     [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[9.790s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KactivateWithPositionMode[m[K(int)[m[K’:
+[9.791s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:54:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.792s]    54 |         void activateWithPositionMode([01;35m[Kint dxl_id[m[K)
+[9.792s]       |                                       [01;35m[K~~~~^~~~~~[m[K
+[9.793s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KactivateWithVelocityMode[m[K(int)[m[K’:
+[9.793s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:65:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.793s]    65 |         void activateWithVelocityMode([01;35m[Kint dxl_id[m[K)
+[9.794s]       |                                       [01;35m[K~~~~^~~~~~[m[K
+[9.795s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[Kdeactivate[m[K(int)[m[K’:
+[9.795s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:76:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.796s]    76 |         void deactivate([01;35m[Kint dxl_id[m[K)
+[9.796s]       |                         [01;35m[K~~~~^~~~~~[m[K
+[9.797s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KsetTargetPositionRadian[m[K(int, double)[m[K’:
+[9.797s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:86:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdxl_cmd[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.797s]    86 |             int [01;35m[Kdxl_cmd[m[K = command * RAD_TO_DXL_POSITION + 2048;
+[9.798s]       |                 [01;35m[K^~~~~~~[m[K
+[9.798s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:84:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.799s]    84 |         void setTargetPositionRadian([01;35m[Kint dxl_id[m[K, double command)
+[9.799s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[9.800s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KsetTargetVelocityRadianPerSec[m[K(int, double)[m[K’:
+[9.800s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:92:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdxl_cmd[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[9.801s]    92 |             int [01;35m[Kdxl_cmd[m[K = command * RAD_S_TO_RPM * RPM_TO_DXL_VELOCITY;
+[9.801s]       |                 [01;35m[K^~~~~~~[m[K
+[9.801s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.802s]    90 |         void setTargetVelocityRadianPerSec([01;35m[Kint dxl_id[m[K, double command)
+[9.802s]       |                                            [01;35m[K~~~~^~~~~~[m[K
+[9.803s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In member function ‘[01m[Kdouble XL330Driver::[01;32m[KgetPositionRadian[m[K(int)[m[K’:
+[9.803s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:96:38:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.803s]    96 |         double getPositionRadian([01;35m[Kint dxl_id[m[K)
+[9.804s]       |                                  [01;35m[K~~~~^~~~~~[m[K
+[9.804s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:[m[K In member function ‘[01m[Kdouble XL330Driver::[01;32m[KgetVelocityRadianPerSec[m[K(int)[m[K’:
+[9.805s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:103:44:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[9.805s]   103 |         double getVelocityRadianPerSec([01;35m[Kint dxl_id[m[K)
+[9.806s]       |                                        [01;35m[K~~~~^~~~~~[m[K
+[12.344s] [100%] [32m[1mLinking CXX executable test_motors[0m
+[13.088s] [100%] Built target test_motors

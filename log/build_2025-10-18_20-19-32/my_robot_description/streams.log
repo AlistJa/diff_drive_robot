@@ -1,0 +1,30 @@
+[7.200s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_description -- -j4 -l4
+[8.201s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_description -- -j4 -l4
+[8.273s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_description
+[8.351s] -- Install configuration: ""
+[8.353s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf
+[8.354s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/mobile_base.xacro
+[8.360s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/mobile_base.ros2_control.xacro
+[8.361s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/common_properties.xacro
+[8.364s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/my_robot.urdf.xacro
+[8.368s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//launch
+[8.368s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//launch/display.launch.xml
+[8.369s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//launch/display.launch.py
+[8.374s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//rviz
+[8.375s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//rviz/urdf_config.rviz
+[8.376s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/ament_index/resource_index/package_run_dependencies/my_robot_description
+[8.381s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/ament_index/resource_index/parent_prefix_path/my_robot_description
+[8.383s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.sh
+[8.384s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.dsv
+[8.386s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/path.sh
+[8.388s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/path.dsv
+[8.390s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.bash
+[8.390s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.sh
+[8.392s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.zsh
+[8.394s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.dsv
+[8.395s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.dsv
+[8.397s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/ament_index/resource_index/packages/my_robot_description
+[8.397s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig.cmake
+[8.398s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig-version.cmake
+[8.399s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.xml
+[8.406s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_description

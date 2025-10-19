@@ -1,0 +1,19 @@
+[0.168s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[1.307s] [ 33%] [32mBuilding CXX object CMakeFiles/my_robot_hardware.dir/src/mobile_base_hardware_interface.cpp.o[0m
+[15.259s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn mobile_base_hardware::MobileBaseHardwareInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’:
+[15.261s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:8:53:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn hardware_interface::SystemInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’ is deprecated: Use on_init(const HardwareComponentInterfaceParams & params) instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[15.263s]     8 |     if ([01;35m[Khardware_interface::SystemInterface::on_init(info)[m[K !=
+[15.264s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[15.264s] In file included from [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/mobile_base_hardware_interface.hpp:4[m[K,
+[15.265s]                  from [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:1[m[K:
+[15.266s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/system_interface.hpp:243:26:[m[K [01;36m[Knote: [m[Kdeclared here
+[15.267s]   243 |   virtual CallbackReturn [01;36m[Kon_init[m[K(const HardwareInfo & hardware_info)
+[15.268s]       |                          [01;36m[K^~~~~~~[m[K
+[15.270s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type mobile_base_hardware::MobileBaseHardwareInterface::[01;32m[Kread[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[15.270s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:74:44:[m[K [01;31m[Kerror: [m[K‘[01m[Kusing std::__shared_ptr_access<Ddbot_control::GPIODevice, __gnu_cxx::_S_atomic, false, false>::element_type = class Ddbot_control::GPIODevice[m[K’ {aka ‘[01m[Kclass Ddbot_control::GPIODevice[m[K’} has no member named ‘[01m[KgetVelocityRadianPerSec[m[K’
+[15.271s]    74 |     double right_vel = 0.0;-1.0 * driver_->[01;31m[KgetVelocityRadianPerSec[m[K(right_motor_id_);
+[15.271s]       |                                            [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~[m[K
+[20.765s] gmake[2]: *** [CMakeFiles/my_robot_hardware.dir/build.make:76: CMakeFiles/my_robot_hardware.dir/src/mobile_base_hardware_interface.cpp.o] Error 1
+[20.766s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/my_robot_hardware.dir/all] Error 2
+[20.767s] gmake: *** [Makefile:146: all] Error 2
+[20.776s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4

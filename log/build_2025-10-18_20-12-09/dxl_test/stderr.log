@@ -1,0 +1,8 @@
+In file included from [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/src/test_motors.cpp:2[m[K:
+[01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+   21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/test_motors.dir/build.make:76: CMakeFiles/test_motors.dir/src/test_motors.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/test_motors.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

@@ -1,0 +1,339 @@
+[1.426s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[1.427s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=4, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0xffffba49fa10>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0xffffba684bc0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0xffffba684bc0>>, mixin_verb=('build',))
+[1.731s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[1.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[1.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[1.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[1.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[1.732s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[1.733s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/JT/projects/diff_dr_robot_ws'
+[1.733s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[1.733s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[1.734s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[1.734s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[1.734s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[1.734s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[1.735s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[1.735s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[1.735s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[1.946s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[1.947s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[1.947s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[1.947s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[1.948s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[1.949s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[1.950s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[1.951s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[1.952s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[1.958s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[1.959s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[1.959s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[1.960s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[1.960s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[1.961s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[1.961s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[1.961s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[1.961s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[1.962s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[1.962s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[1.962s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[1.962s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[1.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[1.963s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[1.964s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[1.964s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extensions ['ignore', 'ignore_ament_install']
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extension 'ignore'
+[1.966s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extension 'ignore_ament_install'
+[1.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extensions ['colcon_pkg']
+[1.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extension 'colcon_pkg'
+[1.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extensions ['colcon_meta']
+[1.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extension 'colcon_meta'
+[1.967s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extensions ['ros']
+[1.968s] Level 1:colcon.colcon_core.package_identification:_identify(src/dxl_test) by extension 'ros'
+[1.984s] DEBUG:colcon.colcon_core.package_identification:Package 'src/dxl_test' with type 'ros.ament_cmake' and name 'dxl_test'
+[1.986s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['ignore', 'ignore_ament_install']
+[1.986s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ignore'
+[1.987s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ignore_ament_install'
+[1.987s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['colcon_pkg']
+[1.987s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'colcon_pkg'
+[1.988s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['colcon_meta']
+[1.988s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'colcon_meta'
+[1.988s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extensions ['ros']
+[1.988s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_bringup) by extension 'ros'
+[1.992s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_bringup' with type 'ros.ament_cmake' and name 'my_robot_bringup'
+[1.993s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['ignore', 'ignore_ament_install']
+[1.993s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ignore'
+[1.994s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ignore_ament_install'
+[1.994s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['colcon_pkg']
+[1.994s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'colcon_pkg'
+[1.994s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['colcon_meta']
+[1.994s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'colcon_meta'
+[1.995s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extensions ['ros']
+[1.995s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_description) by extension 'ros'
+[1.997s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_description' with type 'ros.ament_cmake' and name 'my_robot_description'
+[1.998s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extensions ['ignore', 'ignore_ament_install']
+[1.999s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extension 'ignore'
+[1.999s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extension 'ignore_ament_install'
+[2.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extensions ['colcon_pkg']
+[2.000s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extension 'colcon_pkg'
+[2.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extensions ['colcon_meta']
+[2.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extension 'colcon_meta'
+[2.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extensions ['ros']
+[2.001s] Level 1:colcon.colcon_core.package_identification:_identify(src/my_robot_hardware) by extension 'ros'
+[2.004s] DEBUG:colcon.colcon_core.package_identification:Package 'src/my_robot_hardware' with type 'ros.ament_cmake' and name 'my_robot_hardware'
+[2.005s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[2.005s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[2.005s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[2.005s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[2.005s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[2.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[2.142s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[2.173s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 4 installed packages in /home/JT/projects/diff_dr_robot_ws/install
+[2.186s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 252 installed packages in /opt/ros/jazzy
+[2.189s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[2.637s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'cmake_args' from command line to 'None'
+[2.637s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'cmake_target' from command line to 'None'
+[2.637s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.637s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'cmake_clean_cache' from command line to 'False'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'cmake_clean_first' from command line to 'False'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'cmake_force_configure' from command line to 'False'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'ament_cmake_args' from command line to 'None'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'catkin_cmake_args' from command line to 'None'
+[2.638s] Level 5:colcon.colcon_core.verb:set package 'dxl_test' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.638s] DEBUG:colcon.colcon_core.verb:Building package 'dxl_test' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/JT/projects/diff_dr_robot_ws/build/dxl_test', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/JT/projects/diff_dr_robot_ws/install/dxl_test', 'merge_install': False, 'path': '/home/JT/projects/diff_dr_robot_ws/src/dxl_test', 'symlink_install': False, 'test_result_base': None}
+[2.639s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_args' from command line to 'None'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_target' from command line to 'None'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_clean_cache' from command line to 'False'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_clean_first' from command line to 'False'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'cmake_force_configure' from command line to 'False'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'ament_cmake_args' from command line to 'None'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'catkin_cmake_args' from command line to 'None'
+[2.640s] Level 5:colcon.colcon_core.verb:set package 'my_robot_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.641s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description', 'merge_install': False, 'path': '/home/JT/projects/diff_dr_robot_ws/src/my_robot_description', 'symlink_install': False, 'test_result_base': None}
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'cmake_args' from command line to 'None'
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'cmake_target' from command line to 'None'
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'cmake_clean_cache' from command line to 'False'
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'cmake_clean_first' from command line to 'False'
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'cmake_force_configure' from command line to 'False'
+[2.642s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'ament_cmake_args' from command line to 'None'
+[2.643s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'catkin_cmake_args' from command line to 'None'
+[2.643s] Level 5:colcon.colcon_core.verb:set package 'my_robot_hardware' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.643s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_hardware' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware', 'merge_install': False, 'path': '/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware', 'symlink_install': False, 'test_result_base': None}
+[2.644s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_args' from command line to 'None'
+[2.644s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target' from command line to 'None'
+[2.644s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[2.645s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_cache' from command line to 'False'
+[2.645s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_clean_first' from command line to 'False'
+[2.645s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'cmake_force_configure' from command line to 'False'
+[2.645s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'ament_cmake_args' from command line to 'None'
+[2.645s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_cmake_args' from command line to 'None'
+[2.645s] Level 5:colcon.colcon_core.verb:set package 'my_robot_bringup' build argument 'catkin_skip_building_tests' from command line to 'False'
+[2.645s] DEBUG:colcon.colcon_core.verb:Building package 'my_robot_bringup' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup', 'merge_install': False, 'path': '/home/JT/projects/diff_dr_robot_ws/src/my_robot_bringup', 'symlink_install': False, 'test_result_base': None}
+[2.646s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[2.649s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[2.650s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/JT/projects/diff_dr_robot_ws/src/my_robot_description' with build type 'ament_cmake'
+[2.650s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/JT/projects/diff_dr_robot_ws/src/my_robot_description'
+[2.670s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[2.671s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.672s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.694s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/JT/projects/diff_dr_robot_ws/src/dxl_test' with build type 'ament_cmake'
+[2.694s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/JT/projects/diff_dr_robot_ws/src/dxl_test'
+[2.695s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.696s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.715s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware' with build type 'ament_cmake'
+[2.716s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware'
+[2.717s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[2.717s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[2.754s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_description -- -j4 -l4
+[2.783s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/dxl_test -- -j4 -l4
+[2.810s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[3.908s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_description -- -j4 -l4
+[3.973s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_description
+[4.058s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_description)
+[4.061s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_description
+[4.091s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description' for CMake module files
+[4.099s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description' for CMake config files
+[4.101s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_description', 'cmake_prefix_path')
+[4.102s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.ps1'
+[4.107s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.dsv'
+[4.111s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.sh'
+[4.116s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/bin'
+[4.117s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/lib/pkgconfig/my_robot_description.pc'
+[4.118s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/lib/python3.12/site-packages'
+[4.120s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/bin'
+[4.121s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.ps1'
+[4.126s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.dsv'
+[4.131s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.sh'
+[4.136s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.bash'
+[4.143s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.zsh'
+[4.147s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/colcon-core/packages/my_robot_description)
+[4.153s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_description)
+[4.155s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description' for CMake module files
+[4.162s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description' for CMake config files
+[4.164s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_description', 'cmake_prefix_path')
+[4.166s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.ps1'
+[4.169s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.dsv'
+[4.172s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/hook/cmake_prefix_path.sh'
+[4.177s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/bin'
+[4.177s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/lib/pkgconfig/my_robot_description.pc'
+[4.178s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/lib/python3.12/site-packages'
+[4.179s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/bin'
+[4.181s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.ps1'
+[4.184s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.dsv'
+[4.188s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.sh'
+[4.192s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.bash'
+[4.195s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.zsh'
+[4.198s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/colcon-core/packages/my_robot_description)
+[4.200s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/JT/projects/diff_dr_robot_ws/src/my_robot_bringup' with build type 'ament_cmake'
+[4.201s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/JT/projects/diff_dr_robot_ws/src/my_robot_bringup'
+[4.201s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[4.202s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[4.229s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/dxl_test -- -j4 -l4
+[4.246s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/dxl_test
+[4.276s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup': CMAKE_PREFIX_PATH=/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup -- -j4 -l4
+[4.348s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dxl_test)
+[4.349s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test' for CMake module files
+[4.351s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/dxl_test
+[4.355s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test' for CMake config files
+[4.357s] Level 1:colcon.colcon_core.shell:create_environment_hook('dxl_test', 'cmake_prefix_path')
+[4.358s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/hook/cmake_prefix_path.ps1'
+[4.365s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/hook/cmake_prefix_path.dsv'
+[4.369s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/hook/cmake_prefix_path.sh'
+[4.374s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib'
+[4.375s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/bin'
+[4.376s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/pkgconfig/dxl_test.pc'
+[4.377s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/python3.12/site-packages'
+[4.379s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/bin'
+[4.380s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.ps1'
+[4.382s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.dsv'
+[4.384s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.sh'
+[4.386s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.bash'
+[4.389s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.zsh'
+[4.391s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/colcon-core/packages/dxl_test)
+[4.394s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(dxl_test)
+[4.395s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test' for CMake module files
+[4.398s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test' for CMake config files
+[4.400s] Level 1:colcon.colcon_core.shell:create_environment_hook('dxl_test', 'cmake_prefix_path')
+[4.401s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/hook/cmake_prefix_path.ps1'
+[4.403s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/hook/cmake_prefix_path.dsv'
+[4.405s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/hook/cmake_prefix_path.sh'
+[4.409s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib'
+[4.409s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/bin'
+[4.410s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/pkgconfig/dxl_test.pc'
+[4.411s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/python3.12/site-packages'
+[4.412s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/bin'
+[4.413s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.ps1'
+[4.419s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.dsv'
+[4.423s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.sh'
+[4.426s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.bash'
+[4.429s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.zsh'
+[4.432s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/colcon-core/packages/dxl_test)
+[4.567s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup -- -j4 -l4
+[4.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup': CMAKE_PREFIX_PATH=/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup
+[4.649s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[4.650s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup' for CMake module files
+[4.654s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup' returned '0': CMAKE_PREFIX_PATH=/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup
+[4.659s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup' for CMake config files
+[4.661s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[4.661s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[4.666s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[4.668s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[4.671s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/bin'
+[4.672s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[4.673s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/lib/python3.12/site-packages'
+[4.674s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/bin'
+[4.675s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[4.679s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[4.682s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[4.685s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[4.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[4.690s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[4.694s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_bringup)
+[4.696s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup' for CMake module files
+[4.700s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup' for CMake config files
+[4.702s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_bringup', 'cmake_prefix_path')
+[4.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.ps1'
+[4.708s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.dsv'
+[4.711s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/hook/cmake_prefix_path.sh'
+[4.717s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/bin'
+[4.717s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/lib/pkgconfig/my_robot_bringup.pc'
+[4.719s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/lib/python3.12/site-packages'
+[4.721s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/bin'
+[4.723s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.ps1'
+[4.729s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv'
+[4.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.sh'
+[4.738s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.bash'
+[4.742s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.zsh'
+[4.746s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/colcon-core/packages/my_robot_bringup)
+[21.770s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[21.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware
+[21.862s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_hardware)
+[21.863s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware' for CMake module files
+[21.865s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware
+[21.867s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware' for CMake config files
+[21.869s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_hardware', 'cmake_prefix_path')
+[21.870s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/cmake_prefix_path.ps1'
+[21.872s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/cmake_prefix_path.dsv'
+[21.873s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/cmake_prefix_path.sh'
+[21.876s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib'
+[21.877s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_hardware', 'ld_library_path_lib')
+[21.877s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/ld_library_path_lib.ps1'
+[21.879s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/ld_library_path_lib.dsv'
+[21.881s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/ld_library_path_lib.sh'
+[21.883s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/bin'
+[21.884s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/pkgconfig/my_robot_hardware.pc'
+[21.884s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/python3.12/site-packages'
+[21.885s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/bin'
+[21.886s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.ps1'
+[21.889s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.dsv'
+[21.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.sh'
+[21.893s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.bash'
+[21.895s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.zsh'
+[21.897s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/colcon-core/packages/my_robot_hardware)
+[21.900s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(my_robot_hardware)
+[21.901s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware' for CMake module files
+[21.904s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware' for CMake config files
+[21.905s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_hardware', 'cmake_prefix_path')
+[21.906s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/cmake_prefix_path.ps1'
+[21.908s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/cmake_prefix_path.dsv'
+[21.910s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/cmake_prefix_path.sh'
+[21.912s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib'
+[21.913s] Level 1:colcon.colcon_core.shell:create_environment_hook('my_robot_hardware', 'ld_library_path_lib')
+[21.913s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/ld_library_path_lib.ps1'
+[21.915s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/ld_library_path_lib.dsv'
+[21.917s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/hook/ld_library_path_lib.sh'
+[21.919s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/bin'
+[21.919s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/pkgconfig/my_robot_hardware.pc'
+[21.920s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/python3.12/site-packages'
+[21.921s] Level 1:colcon.colcon_core.environment:checking '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/bin'
+[21.923s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.ps1'
+[21.925s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.dsv'
+[21.928s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.sh'
+[21.930s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.bash'
+[21.932s] INFO:colcon.colcon_core.shell:Creating package script '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.zsh'
+[21.934s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/colcon-core/packages/my_robot_hardware)
+[21.936s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[21.937s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[21.938s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[21.939s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[22.021s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[22.021s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[22.022s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[22.022s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[22.107s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.ServiceUnknown: The name org.freedesktop.Notifications was not provided by any .service files
+[22.108s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[22.110s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/JT/projects/diff_dr_robot_ws/install/local_setup.ps1'
+[22.115s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/JT/projects/diff_dr_robot_ws/install/_local_setup_util_ps1.py'
+[22.123s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/JT/projects/diff_dr_robot_ws/install/setup.ps1'
+[22.130s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/JT/projects/diff_dr_robot_ws/install/local_setup.sh'
+[22.134s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/JT/projects/diff_dr_robot_ws/install/_local_setup_util_sh.py'
+[22.138s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/JT/projects/diff_dr_robot_ws/install/setup.sh'
+[22.146s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/JT/projects/diff_dr_robot_ws/install/local_setup.bash'
+[22.150s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/JT/projects/diff_dr_robot_ws/install/setup.bash'
+[22.156s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/JT/projects/diff_dr_robot_ws/install/local_setup.zsh'
+[22.160s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/JT/projects/diff_dr_robot_ws/install/setup.zsh'

@@ -1,0 +1,2 @@
+Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/dxl_test -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/dxl_test
+Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/dxl_test -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/dxl_test

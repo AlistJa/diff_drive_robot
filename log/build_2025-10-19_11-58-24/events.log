@@ -1,0 +1,444 @@
+[0.000000] (-) TimerEvent: {}
+[0.000937] (dxl_test) JobQueued: {'identifier': 'dxl_test', 'dependencies': OrderedDict()}
+[0.001103] (my_robot_description) JobQueued: {'identifier': 'my_robot_description', 'dependencies': OrderedDict()}
+[0.001948] (my_robot_hardware) JobQueued: {'identifier': 'my_robot_hardware', 'dependencies': OrderedDict()}
+[0.002064] (my_robot_bringup) JobQueued: {'identifier': 'my_robot_bringup', 'dependencies': OrderedDict({'my_robot_description': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description'})}
+[0.002539] (my_robot_description) JobStarted: {'identifier': 'my_robot_description'}
+[0.039093] (dxl_test) JobStarted: {'identifier': 'dxl_test'}
+[0.059911] (my_robot_hardware) JobStarted: {'identifier': 'my_robot_hardware'}
+[0.084896] (my_robot_description) JobProgress: {'identifier': 'my_robot_description', 'progress': 'cmake'}
+[0.090294] (my_robot_description) JobProgress: {'identifier': 'my_robot_description', 'progress': 'build'}
+[0.092490] (my_robot_description) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description', '--', '-j4', '-l4'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.103932] (-) TimerEvent: {}
+[0.107960] (dxl_test) JobProgress: {'identifier': 'dxl_test', 'progress': 'cmake'}
+[0.115104] (dxl_test) JobProgress: {'identifier': 'dxl_test', 'progress': 'build'}
+[0.116197] (dxl_test) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/JT/projects/diff_dr_robot_ws/build/dxl_test', '--', '-j4', '-l4'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/dxl_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/dxl_test', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.133456] (my_robot_hardware) JobProgress: {'identifier': 'my_robot_hardware', 'progress': 'cmake'}
+[0.140142] (my_robot_hardware) JobProgress: {'identifier': 'my_robot_hardware', 'progress': 'build'}
+[0.143668] (my_robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware', '--', '-j4', '-l4'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.204463] (-) TimerEvent: {}
+[0.306554] (-) TimerEvent: {}
+[0.410411] (-) TimerEvent: {}
+[0.511675] (-) TimerEvent: {}
+[0.539591] (my_robot_description) CommandEnded: {'returncode': 0}
+[0.545289] (my_robot_description) JobProgress: {'identifier': 'my_robot_description', 'progress': 'install'}
+[0.606065] (my_robot_description) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_description', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[0.611833] (-) TimerEvent: {}
+[0.664642] (my_robot_description) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[0.668053] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf\n'}
+[0.668781] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/mobile_base.xacro\n'}
+[0.669289] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/mobile_base.ros2_control.xacro\n'}
+[0.669703] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/common_properties.xacro\n'}
+[0.670380] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//urdf/my_robot.urdf.xacro\n'}
+[0.670909] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//launch\n'}
+[0.672506] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//launch/display.launch.xml\n'}
+[0.674662] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//launch/display.launch.py\n'}
+[0.675619] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//rviz\n'}
+[0.676600] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description//rviz/urdf_config.rviz\n'}
+[0.677765] (dxl_test) StdoutLine: {'line': b'[100%] Built target test_motors\n'}
+[0.678560] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/ament_index/resource_index/package_run_dependencies/my_robot_description\n'}
+[0.681636] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/ament_index/resource_index/parent_prefix_path/my_robot_description\n'}
+[0.682828] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.sh\n'}
+[0.683543] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/ament_prefix_path.dsv\n'}
+[0.686804] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/path.sh\n'}
+[0.687827] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/environment/path.dsv\n'}
+[0.689383] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.bash\n'}
+[0.692680] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.sh\n'}
+[0.694616] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.zsh\n'}
+[0.695927] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/local_setup.dsv\n'}
+[0.697357] (my_robot_description) StdoutLine: {'line': b'-- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.dsv\n'}
+[0.697912] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/ament_index/resource_index/packages/my_robot_description\n'}
+[0.698759] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig.cmake\n'}
+[0.699821] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/cmake/my_robot_descriptionConfig-version.cmake\n'}
+[0.701063] (my_robot_description) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_description/share/my_robot_description/package.xml\n'}
+[0.711159] (my_robot_description) CommandEnded: {'returncode': 0}
+[0.714881] (-) TimerEvent: {}
+[0.776913] (my_robot_hardware) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/my_robot_hardware.dir/src/mobile_base_hardware_interface.cpp.o\x1b[0m\n'}
+[0.816082] (-) TimerEvent: {}
+[0.917301] (-) TimerEvent: {}
+[0.927203] (my_robot_description) JobEnded: {'identifier': 'my_robot_description', 'rc': 0}
+[0.932326] (my_robot_bringup) JobStarted: {'identifier': 'my_robot_bringup'}
+[0.964321] (dxl_test) CommandEnded: {'returncode': 0}
+[0.980178] (dxl_test) JobProgress: {'identifier': 'dxl_test', 'progress': 'install'}
+[0.986327] (dxl_test) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/JT/projects/diff_dr_robot_ws/build/dxl_test'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/dxl_test', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/dxl_test', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.003830] (my_robot_bringup) JobProgress: {'identifier': 'my_robot_bringup', 'progress': 'cmake'}
+[1.019077] (-) TimerEvent: {}
+[1.024629] (my_robot_bringup) JobProgress: {'identifier': 'my_robot_bringup', 'progress': 'build'}
+[1.034503] (my_robot_bringup) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup', '--', '-j4', '-l4'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.078671] (dxl_test) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.091643] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/dxl_test/test_motors\n'}
+[1.103237] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/package_run_dependencies/dxl_test\n'}
+[1.105943] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/parent_prefix_path/dxl_test\n'}
+[1.106743] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/ament_prefix_path.sh\n'}
+[1.112305] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/ament_prefix_path.dsv\n'}
+[1.112996] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/path.sh\n'}
+[1.113583] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/path.dsv\n'}
+[1.116979] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.bash\n'}
+[1.117790] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.sh\n'}
+[1.118929] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.zsh\n'}
+[1.119852] (-) TimerEvent: {}
+[1.124521] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.dsv\n'}
+[1.125602] (dxl_test) StdoutLine: {'line': b'-- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.dsv\n'}
+[1.128264] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/packages/dxl_test\n'}
+[1.130473] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/cmake/dxl_testConfig.cmake\n'}
+[1.131595] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/cmake/dxl_testConfig-version.cmake\n'}
+[1.132498] (dxl_test) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.xml\n'}
+[1.150733] (dxl_test) CommandEnded: {'returncode': 0}
+[1.219998] (-) TimerEvent: {}
+[1.253215] (dxl_test) JobEnded: {'identifier': 'dxl_test', 'rc': 0}
+[1.322205] (-) TimerEvent: {}
+[1.355595] (my_robot_bringup) CommandEnded: {'returncode': 0}
+[1.368141] (my_robot_bringup) JobProgress: {'identifier': 'my_robot_bringup', 'progress': 'install'}
+[1.368534] (my_robot_bringup) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_bringup', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[1.422453] (-) TimerEvent: {}
+[1.449711] (my_robot_bringup) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.455847] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup//config\n'}
+[1.463417] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup//config/my_robot_controllers.yaml\n'}
+[1.464566] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup//launch\n'}
+[1.470503] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup//launch/my_robot.launch.py\n'}
+[1.479249] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup//launch/my_robot.launch.xml\n'}
+[1.481613] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/ament_index/resource_index/package_run_dependencies/my_robot_bringup\n'}
+[1.486709] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/ament_index/resource_index/parent_prefix_path/my_robot_bringup\n'}
+[1.487882] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.sh\n'}
+[1.492177] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/ament_prefix_path.dsv\n'}
+[1.493568] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/path.sh\n'}
+[1.498077] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/environment/path.dsv\n'}
+[1.501544] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.bash\n'}
+[1.502402] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.sh\n'}
+[1.508569] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.zsh\n'}
+[1.509538] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/local_setup.dsv\n'}
+[1.515219] (my_robot_bringup) StdoutLine: {'line': b'-- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.dsv\n'}
+[1.517498] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/ament_index/resource_index/packages/my_robot_bringup\n'}
+[1.518523] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig.cmake\n'}
+[1.521943] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/cmake/my_robot_bringupConfig-version.cmake\n'}
+[1.525269] (-) TimerEvent: {}
+[1.526576] (my_robot_bringup) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup/share/my_robot_bringup/package.xml\n'}
+[1.527395] (my_robot_bringup) CommandEnded: {'returncode': 0}
+[1.625744] (-) TimerEvent: {}
+[1.632752] (my_robot_bringup) JobEnded: {'identifier': 'my_robot_bringup', 'rc': 0}
+[1.726266] (-) TimerEvent: {}
+[1.829850] (-) TimerEvent: {}
+[1.932397] (-) TimerEvent: {}
+[2.033582] (-) TimerEvent: {}
+[2.137465] (-) TimerEvent: {}
+[2.238207] (-) TimerEvent: {}
+[2.338870] (-) TimerEvent: {}
+[2.439554] (-) TimerEvent: {}
+[2.540175] (-) TimerEvent: {}
+[2.640994] (-) TimerEvent: {}
+[2.741762] (-) TimerEvent: {}
+[2.842484] (-) TimerEvent: {}
+[2.943154] (-) TimerEvent: {}
+[3.043860] (-) TimerEvent: {}
+[3.144884] (-) TimerEvent: {}
+[3.245589] (-) TimerEvent: {}
+[3.346282] (-) TimerEvent: {}
+[3.447270] (-) TimerEvent: {}
+[3.547935] (-) TimerEvent: {}
+[3.648705] (-) TimerEvent: {}
+[3.749456] (-) TimerEvent: {}
+[3.851203] (-) TimerEvent: {}
+[3.953138] (-) TimerEvent: {}
+[4.054200] (-) TimerEvent: {}
+[4.157619] (-) TimerEvent: {}
+[4.260676] (-) TimerEvent: {}
+[4.361408] (-) TimerEvent: {}
+[4.462115] (-) TimerEvent: {}
+[4.562878] (-) TimerEvent: {}
+[4.664476] (-) TimerEvent: {}
+[4.765485] (-) TimerEvent: {}
+[4.866288] (-) TimerEvent: {}
+[4.967613] (-) TimerEvent: {}
+[5.068422] (-) TimerEvent: {}
+[5.169386] (-) TimerEvent: {}
+[5.270127] (-) TimerEvent: {}
+[5.370947] (-) TimerEvent: {}
+[5.471835] (-) TimerEvent: {}
+[5.572708] (-) TimerEvent: {}
+[5.673671] (-) TimerEvent: {}
+[5.775105] (-) TimerEvent: {}
+[5.878195] (-) TimerEvent: {}
+[5.978904] (-) TimerEvent: {}
+[6.079741] (-) TimerEvent: {}
+[6.180562] (-) TimerEvent: {}
+[6.282099] (-) TimerEvent: {}
+[6.382897] (-) TimerEvent: {}
+[6.483746] (-) TimerEvent: {}
+[6.584492] (-) TimerEvent: {}
+[6.685189] (-) TimerEvent: {}
+[6.785909] (-) TimerEvent: {}
+[6.886650] (-) TimerEvent: {}
+[6.987626] (-) TimerEvent: {}
+[7.092066] (-) TimerEvent: {}
+[7.192885] (-) TimerEvent: {}
+[7.293713] (-) TimerEvent: {}
+[7.394566] (-) TimerEvent: {}
+[7.498318] (-) TimerEvent: {}
+[7.599235] (-) TimerEvent: {}
+[7.700207] (-) TimerEvent: {}
+[7.801127] (-) TimerEvent: {}
+[7.901850] (-) TimerEvent: {}
+[8.002755] (-) TimerEvent: {}
+[8.103629] (-) TimerEvent: {}
+[8.204600] (-) TimerEvent: {}
+[8.307818] (-) TimerEvent: {}
+[8.408676] (-) TimerEvent: {}
+[8.509704] (-) TimerEvent: {}
+[8.610553] (-) TimerEvent: {}
+[8.712110] (-) TimerEvent: {}
+[8.813688] (-) TimerEvent: {}
+[8.914924] (-) TimerEvent: {}
+[9.015751] (-) TimerEvent: {}
+[9.116614] (-) TimerEvent: {}
+[9.217453] (-) TimerEvent: {}
+[9.318218] (-) TimerEvent: {}
+[9.419345] (-) TimerEvent: {}
+[9.520234] (-) TimerEvent: {}
+[9.621106] (-) TimerEvent: {}
+[9.722407] (-) TimerEvent: {}
+[9.823182] (-) TimerEvent: {}
+[9.924170] (-) TimerEvent: {}
+[10.024995] (-) TimerEvent: {}
+[10.125879] (-) TimerEvent: {}
+[10.226743] (-) TimerEvent: {}
+[10.327721] (-) TimerEvent: {}
+[10.429114] (-) TimerEvent: {}
+[10.531619] (-) TimerEvent: {}
+[10.634492] (-) TimerEvent: {}
+[10.735331] (-) TimerEvent: {}
+[10.836180] (-) TimerEvent: {}
+[10.937008] (-) TimerEvent: {}
+[11.037925] (-) TimerEvent: {}
+[11.139179] (-) TimerEvent: {}
+[11.241347] (-) TimerEvent: {}
+[11.342997] (-) TimerEvent: {}
+[11.443786] (-) TimerEvent: {}
+[11.544600] (-) TimerEvent: {}
+[11.645612] (-) TimerEvent: {}
+[11.746660] (-) TimerEvent: {}
+[11.848342] (-) TimerEvent: {}
+[11.949060] (-) TimerEvent: {}
+[12.049785] (-) TimerEvent: {}
+[12.151197] (-) TimerEvent: {}
+[12.254077] (-) TimerEvent: {}
+[12.354816] (-) TimerEvent: {}
+[12.455773] (-) TimerEvent: {}
+[12.557057] (-) TimerEvent: {}
+[12.658173] (-) TimerEvent: {}
+[12.758871] (-) TimerEvent: {}
+[12.859954] (-) TimerEvent: {}
+[12.960805] (-) TimerEvent: {}
+[13.061837] (-) TimerEvent: {}
+[13.163443] (-) TimerEvent: {}
+[13.265108] (-) TimerEvent: {}
+[13.366159] (-) TimerEvent: {}
+[13.467235] (-) TimerEvent: {}
+[13.568427] (-) TimerEvent: {}
+[13.669124] (-) TimerEvent: {}
+[13.769790] (-) TimerEvent: {}
+[13.870595] (-) TimerEvent: {}
+[13.971308] (-) TimerEvent: {}
+[14.072002] (-) TimerEvent: {}
+[14.172875] (-) TimerEvent: {}
+[14.275338] (-) TimerEvent: {}
+[14.376317] (-) TimerEvent: {}
+[14.477205] (-) TimerEvent: {}
+[14.578393] (-) TimerEvent: {}
+[14.679151] (-) TimerEvent: {}
+[14.779927] (-) TimerEvent: {}
+[14.880727] (-) TimerEvent: {}
+[14.981704] (-) TimerEvent: {}
+[15.083648] (-) TimerEvent: {}
+[15.184872] (-) TimerEvent: {}
+[15.285862] (-) TimerEvent: {}
+[15.386753] (-) TimerEvent: {}
+[15.487679] (-) TimerEvent: {}
+[15.590415] (-) TimerEvent: {}
+[15.691496] (-) TimerEvent: {}
+[15.792310] (-) TimerEvent: {}
+[15.893329] (-) TimerEvent: {}
+[15.994371] (-) TimerEvent: {}
+[16.095318] (-) TimerEvent: {}
+[16.196625] (-) TimerEvent: {}
+[16.297967] (-) TimerEvent: {}
+[16.399704] (-) TimerEvent: {}
+[16.503829] (-) TimerEvent: {}
+[16.605226] (-) TimerEvent: {}
+[16.708994] (-) TimerEvent: {}
+[16.714192] (my_robot_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvirtual hardware_interface::CallbackReturn mobile_base_hardware::MobileBaseHardwareInterface::\x1b[01;32m\x1b[Kon_init\x1b[m\x1b[K(const hardware_interface::HardwareInfo&)\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[16.717586] (my_robot_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:8:53:\x1b[m\x1b[K \x1b[01;35m\x1b[Kwarning: \x1b[m\x1b[K\xe2\x80\x98\x1b[01m\x1b[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn hardware_interface::SystemInterface::\x1b[01;32m\x1b[Kon_init\x1b[m\x1b[K(const hardware_interface::HardwareInfo&)\x1b[m\x1b[K\xe2\x80\x99 is deprecated: Use on_init(const HardwareComponentInterfaceParams & params) instead. [\x1b[01;35m\x1b[K\x1b]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations\x07-Wdeprecated-declarations\x1b]8;;\x07\x1b[m\x1b[K]\n'}
+[16.718517] (my_robot_hardware) StderrLine: {'line': b'    8 |     if (\x1b[01;35m\x1b[Khardware_interface::SystemInterface::on_init(info)\x1b[m\x1b[K !=\n'}
+[16.719376] (my_robot_hardware) StderrLine: {'line': b'      |         \x1b[01;35m\x1b[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~\x1b[m\x1b[K\n'}
+[16.720066] (my_robot_hardware) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/mobile_base_hardware_interface.hpp:4\x1b[m\x1b[K,\n'}
+[16.720753] (my_robot_hardware) StderrLine: {'line': b'                 from \x1b[01m\x1b[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:1\x1b[m\x1b[K:\n'}
+[16.721568] (my_robot_hardware) StderrLine: {'line': b'\x1b[01m\x1b[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/system_interface.hpp:243:26:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kdeclared here\n'}
+[16.722265] (my_robot_hardware) StderrLine: {'line': b'  243 |   virtual CallbackReturn \x1b[01;36m\x1b[Kon_init\x1b[m\x1b[K(const HardwareInfo & hardware_info)\n'}
+[16.722921] (my_robot_hardware) StderrLine: {'line': b'      |                          \x1b[01;36m\x1b[K^~~~~~~\x1b[m\x1b[K\n'}
+[16.809187] (-) TimerEvent: {}
+[16.910635] (-) TimerEvent: {}
+[17.011431] (-) TimerEvent: {}
+[17.112384] (-) TimerEvent: {}
+[17.213602] (-) TimerEvent: {}
+[17.314438] (-) TimerEvent: {}
+[17.415388] (-) TimerEvent: {}
+[17.517235] (-) TimerEvent: {}
+[17.618146] (-) TimerEvent: {}
+[17.718881] (-) TimerEvent: {}
+[17.819641] (-) TimerEvent: {}
+[17.920411] (-) TimerEvent: {}
+[18.021295] (-) TimerEvent: {}
+[18.121978] (-) TimerEvent: {}
+[18.222700] (-) TimerEvent: {}
+[18.323402] (-) TimerEvent: {}
+[18.424143] (-) TimerEvent: {}
+[18.524829] (-) TimerEvent: {}
+[18.625546] (-) TimerEvent: {}
+[18.726291] (-) TimerEvent: {}
+[18.826973] (-) TimerEvent: {}
+[18.927760] (-) TimerEvent: {}
+[19.028566] (-) TimerEvent: {}
+[19.129351] (-) TimerEvent: {}
+[19.230066] (-) TimerEvent: {}
+[19.330838] (-) TimerEvent: {}
+[19.431589] (-) TimerEvent: {}
+[19.532366] (-) TimerEvent: {}
+[19.633091] (-) TimerEvent: {}
+[19.733819] (-) TimerEvent: {}
+[19.834598] (-) TimerEvent: {}
+[19.935373] (-) TimerEvent: {}
+[20.036119] (-) TimerEvent: {}
+[20.136784] (-) TimerEvent: {}
+[20.237546] (-) TimerEvent: {}
+[20.338297] (-) TimerEvent: {}
+[20.439130] (-) TimerEvent: {}
+[20.539853] (-) TimerEvent: {}
+[20.640655] (-) TimerEvent: {}
+[20.741405] (-) TimerEvent: {}
+[20.842112] (-) TimerEvent: {}
+[20.942794] (-) TimerEvent: {}
+[21.043538] (-) TimerEvent: {}
+[21.144570] (-) TimerEvent: {}
+[21.245268] (-) TimerEvent: {}
+[21.345941] (-) TimerEvent: {}
+[21.446723] (-) TimerEvent: {}
+[21.547443] (-) TimerEvent: {}
+[21.648157] (-) TimerEvent: {}
+[21.748858] (-) TimerEvent: {}
+[21.849640] (-) TimerEvent: {}
+[21.950522] (-) TimerEvent: {}
+[22.051208] (-) TimerEvent: {}
+[22.151904] (-) TimerEvent: {}
+[22.253192] (-) TimerEvent: {}
+[22.353992] (-) TimerEvent: {}
+[22.454954] (-) TimerEvent: {}
+[22.555769] (-) TimerEvent: {}
+[22.656549] (-) TimerEvent: {}
+[22.757275] (-) TimerEvent: {}
+[22.859313] (-) TimerEvent: {}
+[22.960147] (-) TimerEvent: {}
+[23.060701] (-) TimerEvent: {}
+[23.161345] (-) TimerEvent: {}
+[23.262072] (-) TimerEvent: {}
+[23.362757] (-) TimerEvent: {}
+[23.463648] (-) TimerEvent: {}
+[23.564364] (-) TimerEvent: {}
+[23.665060] (-) TimerEvent: {}
+[23.765760] (-) TimerEvent: {}
+[23.866496] (-) TimerEvent: {}
+[23.967170] (-) TimerEvent: {}
+[24.067850] (-) TimerEvent: {}
+[24.168639] (-) TimerEvent: {}
+[24.269427] (-) TimerEvent: {}
+[24.370117] (-) TimerEvent: {}
+[24.470797] (-) TimerEvent: {}
+[24.571597] (-) TimerEvent: {}
+[24.672375] (-) TimerEvent: {}
+[24.773085] (-) TimerEvent: {}
+[24.873772] (-) TimerEvent: {}
+[24.974473] (-) TimerEvent: {}
+[25.075152] (-) TimerEvent: {}
+[25.175831] (-) TimerEvent: {}
+[25.276632] (-) TimerEvent: {}
+[25.377342] (-) TimerEvent: {}
+[25.478069] (-) TimerEvent: {}
+[25.578827] (-) TimerEvent: {}
+[25.679566] (-) TimerEvent: {}
+[25.780302] (-) TimerEvent: {}
+[25.881127] (-) TimerEvent: {}
+[25.981831] (-) TimerEvent: {}
+[26.082799] (-) TimerEvent: {}
+[26.183627] (-) TimerEvent: {}
+[26.284332] (-) TimerEvent: {}
+[26.385140] (-) TimerEvent: {}
+[26.485844] (-) TimerEvent: {}
+[26.586616] (-) TimerEvent: {}
+[26.687364] (-) TimerEvent: {}
+[26.788411] (-) TimerEvent: {}
+[26.889270] (-) TimerEvent: {}
+[26.990212] (-) TimerEvent: {}
+[27.091668] (-) TimerEvent: {}
+[27.192897] (-) TimerEvent: {}
+[27.276566] (my_robot_hardware) StdoutLine: {'line': b'[ 66%] \x1b[32m\x1b[1mLinking CXX shared library libmy_robot_hardware.so\x1b[0m\n'}
+[27.293083] (-) TimerEvent: {}
+[27.393734] (-) TimerEvent: {}
+[27.494556] (-) TimerEvent: {}
+[27.595348] (-) TimerEvent: {}
+[27.696125] (-) TimerEvent: {}
+[27.797182] (-) TimerEvent: {}
+[27.898270] (-) TimerEvent: {}
+[27.999728] (-) TimerEvent: {}
+[28.100715] (-) TimerEvent: {}
+[28.202139] (-) TimerEvent: {}
+[28.303166] (-) TimerEvent: {}
+[28.404107] (-) TimerEvent: {}
+[28.505239] (-) TimerEvent: {}
+[28.606377] (-) TimerEvent: {}
+[28.707083] (-) TimerEvent: {}
+[28.807834] (-) TimerEvent: {}
+[28.908713] (-) TimerEvent: {}
+[29.009568] (-) TimerEvent: {}
+[29.110259] (-) TimerEvent: {}
+[29.211805] (-) TimerEvent: {}
+[29.312794] (-) TimerEvent: {}
+[29.413573] (-) TimerEvent: {}
+[29.514349] (-) TimerEvent: {}
+[29.615088] (-) TimerEvent: {}
+[29.691922] (my_robot_hardware) StdoutLine: {'line': b'[100%] Built target my_robot_hardware\n'}
+[29.715258] (-) TimerEvent: {}
+[29.752360] (my_robot_hardware) CommandEnded: {'returncode': 0}
+[29.763440] (my_robot_hardware) JobProgress: {'identifier': 'my_robot_hardware', 'progress': 'install'}
+[29.766074] (my_robot_hardware) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware'], 'cwd': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware', 'env': OrderedDict({'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'JT', 'SSH_CLIENT': '192.168.68.66 46504 22', 'LC_TIME': 'fi_FI.UTF-8', 'GZ_CONFIG_PATH': '/opt/ros/jazzy/opt/sdformat_vendor/share/gz', 'XDG_SESSION_TYPE': 'tty', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib:/opt/ros/jazzy/opt/sdformat_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_tools_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/JT', 'OLDPWD': '/home/JT', 'SSH_TTY': '/dev/pts/6', 'ROS_PYTHON_VERSION': '3', 'LC_MONETARY': 'fi_FI.UTF-8', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLCON_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'JT', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'XDG_SESSION_CLASS': 'user', 'TERM': 'xterm-256color', 'XDG_SESSION_ID': '9', 'PATH': '/opt/ros/jazzy/opt/gz_tools_vendor/bin:/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin', 'LC_ADDRESS': 'fi_FI.UTF-8', 'XDG_RUNTIME_DIR': '/run/user/1000', 'LANG': 'en_US.UTF-8', 'LC_TELEPHONE': 'fi_FI.UTF-8', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'LC_NAME': 'fi_FI.UTF-8', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'LC_MEASUREMENT': 'fi_FI.UTF-8', 'LC_IDENTIFICATION': 'fi_FI.UTF-8', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware', 'LC_ALL': 'en_US.UTF-8', 'SSH_CONNECTION': '192.168.68.66 46504 192.168.68.55 22', 'XDG_DATA_DIRS': '/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/opt/ros/jazzy/lib/python3.12/site-packages', 'LC_NUMERIC': 'fi_FI.UTF-8', 'LC_PAPER': 'fi_FI.UTF-8', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware:/home/JT/projects/diff_dr_robot_ws/install/my_robot_bringup:/home/JT/projects/diff_dr_robot_ws/install/my_robot_description:/home/JT/projects/diff_dr_robot_ws/install/dxl_test:/opt/ros/jazzy/opt/sdformat_vendor:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_tools_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy'}), 'shell': False}
+[29.815452] (-) TimerEvent: {}
+[29.826978] (my_robot_hardware) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[29.831605] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/my_robot_hardware_interface.xml\n'}
+[29.837890] (my_robot_hardware) StdoutLine: {'line': b'-- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/libmy_robot_hardware.so\n'}
+[29.851759] (my_robot_hardware) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/libmy_robot_hardware.so" to ""\n'}
+[29.855377] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include\n'}
+[29.856304] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware\n'}
+[29.856977] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/xl330_driver.hpp\n'}
+[29.857601] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/gpio_device.hpp\n'}
+[29.858064] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/mobile_base_hardware_interface.hpp\n'}
+[29.862071] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/library_path.sh\n'}
+[29.863150] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/library_path.dsv\n'}
+[29.863989] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/package_run_dependencies/my_robot_hardware\n'}
+[29.864999] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/parent_prefix_path/my_robot_hardware\n'}
+[29.870567] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/ament_prefix_path.sh\n'}
+[29.871710] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/ament_prefix_path.dsv\n'}
+[29.872450] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/path.sh\n'}
+[29.873253] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/path.dsv\n'}
+[29.874006] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.bash\n'}
+[29.874766] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.sh\n'}
+[29.876075] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.zsh\n'}
+[29.876837] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.dsv\n'}
+[29.877323] (my_robot_hardware) StdoutLine: {'line': b'-- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.dsv\n'}
+[29.879253] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/packages/my_robot_hardware\n'}
+[29.880117] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/my_robot_hardware\n'}
+[29.880746] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[29.881329] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[29.881859] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/my_robot_hardwareConfig.cmake\n'}
+[29.882469] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/my_robot_hardwareConfig-version.cmake\n'}
+[29.886139] (my_robot_hardware) StdoutLine: {'line': b'-- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.xml\n'}
+[29.892751] (my_robot_hardware) CommandEnded: {'returncode': 0}
+[29.915693] (-) TimerEvent: {}
+[29.981967] (my_robot_hardware) JobEnded: {'identifier': 'my_robot_hardware', 'rc': 0}
+[29.985759] (-) EventReactorShutdown: {}

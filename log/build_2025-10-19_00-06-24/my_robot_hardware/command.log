@@ -1,0 +1,2 @@
+Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4

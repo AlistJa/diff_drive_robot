@@ -1,0 +1,45 @@
+[0.051s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware
+[1.400s] -- The C compiler identification is GNU 13.3.0
+[2.256s] -- The CXX compiler identification is GNU 13.3.0
+[2.352s] -- Detecting C compiler ABI info
+[2.886s] -- Detecting C compiler ABI info - done
+[2.917s] -- Check for working C compiler: /usr/bin/cc - skipped
+[2.919s] -- Detecting C compile features
+[2.922s] -- Detecting C compile features - done
+[2.969s] -- Detecting CXX compiler ABI info
+[3.499s] -- Detecting CXX compiler ABI info - done
+[3.534s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[3.534s] -- Detecting CXX compile features
+[3.536s] -- Detecting CXX compile features - done
+[3.580s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[4.524s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[5.335s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[5.776s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[5.895s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[6.092s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[6.241s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[6.804s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[6.834s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[7.364s] -- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[7.468s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[7.561s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[8.044s] -- Found rclcpp_lifecycle: 28.1.11 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[8.257s] -- Found hardware_interface: 4.35.0 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[10.497s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[10.497s]   By not providing "Finddynamixel_sdk.cmake" in CMAKE_MODULE_PATH this
+[10.498s]   project has asked CMake to find a package configuration file provided by
+[10.498s]   "dynamixel_sdk", but CMake did not find one.
+[10.498s] 
+[10.499s]   Could not find a package configuration file provided by "dynamixel_sdk"
+[10.499s]   with any of the following names:
+[10.499s] 
+[10.500s]     dynamixel_sdkConfig.cmake
+[10.500s]     dynamixel_sdk-config.cmake
+[10.500s] 
+[10.501s]   Add the installation prefix of "dynamixel_sdk" to CMAKE_PREFIX_PATH or set
+[10.501s]   "dynamixel_sdk_DIR" to a directory containing one of the above files.  If
+[10.502s]   "dynamixel_sdk" provides a separate development package or SDK, be sure it
+[10.503s]   has been installed.
+[10.503s] 
+[10.504s] [0m
+[10.504s] -- Configuring incomplete, errors occurred!

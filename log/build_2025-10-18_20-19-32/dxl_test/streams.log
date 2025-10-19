@@ -1,0 +1,23 @@
+[7.015s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/dxl_test -- -j4 -l4
+[8.343s] [100%] Built target test_motors
+[8.535s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/dxl_test -- -j4 -l4
+[8.590s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/dxl_test
+[8.639s] -- Install configuration: ""
+[8.646s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/dxl_test/test_motors
+[8.667s] -- Set non-toolchain portion of runtime path of "/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/dxl_test/test_motors" to ""
+[8.672s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/package_run_dependencies/dxl_test
+[8.684s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/parent_prefix_path/dxl_test
+[8.700s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/ament_prefix_path.sh
+[8.708s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/ament_prefix_path.dsv
+[8.721s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/path.sh
+[8.728s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/path.dsv
+[8.736s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.bash
+[8.741s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.sh
+[8.751s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.zsh
+[8.759s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.dsv
+[8.764s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.dsv
+[8.771s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/packages/dxl_test
+[8.773s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/cmake/dxl_testConfig.cmake
+[8.783s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/cmake/dxl_testConfig-version.cmake
+[8.789s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.xml
+[8.802s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/dxl_test

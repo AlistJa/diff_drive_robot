@@ -1,0 +1,36 @@
+[0.114s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[2.075s] [ 33%] [32mBuilding CXX object CMakeFiles/my_robot_hardware.dir/src/gpio_device.cpp.o[0m
+[6.396s] [ 66%] [32m[1mLinking CXX shared library libmy_robot_hardware.so[0m
+[13.415s] [100%] Built target my_robot_hardware
+[13.490s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[13.537s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware
+[13.619s] -- Install configuration: ""
+[13.637s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/my_robot_hardware_interface.xml
+[13.662s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/libmy_robot_hardware.so
+[13.677s] -- Set non-toolchain portion of runtime path of "/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/libmy_robot_hardware.so" to ""
+[13.681s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include
+[13.683s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware
+[13.685s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/xl330_driver.hpp
+[13.686s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/gpio_device.hpp
+[13.689s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/mobile_base_hardware_interface.hpp
+[13.701s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/library_path.sh
+[13.707s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/library_path.dsv
+[13.723s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/package_run_dependencies/my_robot_hardware
+[13.726s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/parent_prefix_path/my_robot_hardware
+[13.744s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/ament_prefix_path.sh
+[13.745s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/ament_prefix_path.dsv
+[13.746s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/path.sh
+[13.747s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/path.dsv
+[13.748s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.bash
+[13.748s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.sh
+[13.749s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.zsh
+[13.750s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.dsv
+[13.750s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.dsv
+[13.757s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/packages/my_robot_hardware
+[13.762s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/my_robot_hardware
+[13.765s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[13.767s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[13.769s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/my_robot_hardwareConfig.cmake
+[13.770s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/my_robot_hardwareConfig-version.cmake
+[13.771s] -- Up-to-date: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.xml
+[13.779s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware

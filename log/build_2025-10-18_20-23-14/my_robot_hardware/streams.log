@@ -1,0 +1,87 @@
+[0.064s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[0.401s] [ 50%] [32mBuilding CXX object CMakeFiles/my_robot_hardware.dir/src/mobile_base_hardware_interface.cpp.o[0m
+[11.896s] In file included from [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/mobile_base_hardware_interface.hpp:5[m[K,
+[11.896s]                  from [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:1[m[K:
+[11.897s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In constructor ‘[01m[KXL330Driver::[01;32m[KXL330Driver[m[K(std::string)[m[K’:
+[11.897s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:26:33:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdevice_name[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.898s]    26 |         XL330Driver([01;35m[Kstd::string device_name[m[K){
+[11.898s]       |                     [01;35m[K~~~~~~~~~~~~^~~~~~~~~~~[m[K
+[11.899s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KactivateWithPositionMode[m[K(int)[m[K’:
+[11.899s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:55:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.900s]    55 |         void activateWithPositionMode([01;35m[Kint dxl_id[m[K)
+[11.901s]       |                                       [01;35m[K~~~~^~~~~~[m[K
+[11.901s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KactivateWithVelocityMode[m[K(int)[m[K’:
+[11.902s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:66:43:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.902s]    66 |         void activateWithVelocityMode([01;35m[Kint dxl_id[m[K)
+[11.902s]       |                                       [01;35m[K~~~~^~~~~~[m[K
+[11.903s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[Kdeactivate[m[K(int)[m[K’:
+[11.903s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:77:29:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.904s]    77 |         void deactivate([01;35m[Kint dxl_id[m[K)
+[11.904s]       |                         [01;35m[K~~~~^~~~~~[m[K
+[11.905s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KsetTargetPositionRadian[m[K(int, double)[m[K’:
+[11.905s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:87:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdxl_cmd[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[11.906s]    87 |             int [01;35m[Kdxl_cmd[m[K = command * RAD_TO_DXL_POSITION + 2048;
+[11.906s]       |                 [01;35m[K^~~~~~~[m[K
+[11.907s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:85:42:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.907s]    85 |         void setTargetPositionRadian([01;35m[Kint dxl_id[m[K, double command)
+[11.908s]       |                                      [01;35m[K~~~~^~~~~~[m[K
+[11.908s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In member function ‘[01m[Kvoid XL330Driver::[01;32m[KsetTargetVelocityRadianPerSec[m[K(int, double)[m[K’:
+[11.909s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:93:17:[m[K [01;35m[Kwarning: [m[Kunused variable ‘[01m[Kdxl_cmd[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-variable-Wunused-variable]8;;[m[K]
+[11.910s]    93 |             int [01;35m[Kdxl_cmd[m[K = command * RAD_S_TO_RPM * RPM_TO_DXL_VELOCITY;
+[11.910s]       |                 [01;35m[K^~~~~~~[m[K
+[11.910s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:91:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.911s]    91 |         void setTargetVelocityRadianPerSec([01;35m[Kint dxl_id[m[K, double command)
+[11.911s]       |                                            [01;35m[K~~~~^~~~~~[m[K
+[11.912s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In member function ‘[01m[Kdouble XL330Driver::[01;32m[KgetPositionRadian[m[K(int)[m[K’:
+[11.912s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:97:38:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.912s]    97 |         double getPositionRadian([01;35m[Kint dxl_id[m[K)
+[11.913s]       |                                  [01;35m[K~~~~^~~~~~[m[K
+[11.913s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:[m[K In member function ‘[01m[Kdouble XL330Driver::[01;32m[KgetVelocityRadianPerSec[m[K(int)[m[K’:
+[11.914s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/xl330_driver.hpp:104:44:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kdxl_id[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[11.914s]   104 |         double getVelocityRadianPerSec([01;35m[Kint dxl_id[m[K)
+[11.915s]       |                                        [01;35m[K~~~~^~~~~~[m[K
+[11.915s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::CallbackReturn mobile_base_hardware::MobileBaseHardwareInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’:
+[11.916s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:8:53:[m[K [01;35m[Kwarning: [m[K‘[01m[Kvirtual rclcpp_lifecycle::node_interfaces::LifecycleNodeInterface::CallbackReturn hardware_interface::SystemInterface::[01;32m[Kon_init[m[K(const hardware_interface::HardwareInfo&)[m[K’ is deprecated: Use on_init(const HardwareComponentInterfaceParams & params) instead. [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wdeprecated-declarations-Wdeprecated-declarations]8;;[m[K]
+[11.916s]     8 |     if ([01;35m[Khardware_interface::SystemInterface::on_init(info)[m[K !=
+[11.916s]       |         [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~[m[K
+[11.917s] In file included from [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/include/my_robot_hardware/mobile_base_hardware_interface.hpp:4[m[K:
+[11.917s] [01m[K/opt/ros/jazzy/include/hardware_interface/hardware_interface/system_interface.hpp:243:26:[m[K [01;36m[Knote: [m[Kdeclared here
+[11.918s]   243 |   virtual CallbackReturn [01;36m[Kon_init[m[K(const HardwareInfo & hardware_info)
+[11.918s]       |                          [01;36m[K^~~~~~~[m[K
+[11.918s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:[m[K In member function ‘[01m[Kvirtual hardware_interface::return_type mobile_base_hardware::MobileBaseHardwareInterface::[01;32m[Kread[m[K(const rclcpp::Time&, const rclcpp::Duration&)[m[K’:
+[11.919s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/mobile_base_hardware_interface.cpp:74:33:[m[K [01;35m[Kwarning: [m[Kvalue computed is not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
+[11.919s]    74 |     double right_vel = 0.0;[01;35m[K-1.0 * driver_->getVelocityRadianPerSec(right_motor_id_)[m[K;
+[11.920s]       |                            [01;35m[K~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[21.151s] [100%] [32m[1mLinking CXX shared library libmy_robot_hardware.so[0m
+[23.230s] [100%] Built target my_robot_hardware
+[23.279s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[23.284s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware
+[23.322s] -- Install configuration: ""
+[23.323s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/my_robot_hardware_interface.xml
+[23.325s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/libmy_robot_hardware.so
+[23.337s] -- Set non-toolchain portion of runtime path of "/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/lib/libmy_robot_hardware.so" to ""
+[23.337s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include
+[23.338s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware
+[23.339s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/xl330_driver.hpp
+[23.340s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/include/include/my_robot_hardware/mobile_base_hardware_interface.hpp
+[23.341s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/library_path.sh
+[23.343s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/library_path.dsv
+[23.347s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/package_run_dependencies/my_robot_hardware
+[23.349s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/parent_prefix_path/my_robot_hardware
+[23.350s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/ament_prefix_path.sh
+[23.352s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/ament_prefix_path.dsv
+[23.353s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/path.sh
+[23.355s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/environment/path.dsv
+[23.356s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.bash
+[23.358s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.sh
+[23.360s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.zsh
+[23.362s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/local_setup.dsv
+[23.363s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.dsv
+[23.366s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/packages/my_robot_hardware
+[23.367s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/ament_index/resource_index/hardware_interface__pluginlib__plugin/my_robot_hardware
+[23.369s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/ament_cmake_export_libraries-extras.cmake
+[23.371s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/ament_cmake_export_dependencies-extras.cmake
+[23.373s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/my_robot_hardwareConfig.cmake
+[23.375s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/cmake/my_robot_hardwareConfig-version.cmake
+[23.376s] -- Installing: /home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware/share/my_robot_hardware/package.xml
+[23.384s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --install /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware

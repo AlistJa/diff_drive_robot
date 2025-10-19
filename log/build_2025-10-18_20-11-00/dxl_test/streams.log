@@ -1,0 +1,24 @@
+[0.065s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/dxl_test -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/dxl_test
+[0.137s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.483s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.650s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.690s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.750s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.823s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.115s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.120s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.399s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.091s] -- Configuring done (3.0s)
+[3.172s] -- Generating done (0.0s)
+[3.194s] -- Build files have been written to: /home/JT/projects/diff_dr_robot_ws/build/dxl_test
+[3.222s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/dxl_test -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/dxl_test
+[3.230s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/dxl_test -- -j4 -l4
+[3.526s] [ 50%] [32mBuilding CXX object CMakeFiles/test_motors.dir/src/test_motors.cpp.o[0m
+[5.806s] In file included from [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/src/test_motors.cpp:2[m[K:
+[5.807s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/dxl_test/include/dxl_test/xl330_driver.hpp:21:10:[m[K [01;31m[Kfatal error: [m[Kdynamixel_sdk/dynamixel_sdk.h: No such file or directory
+[5.807s]    21 | #include [01;31m[K<dynamixel_sdk/dynamixel_sdk.h>[m[K
+[5.807s]       |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+[5.808s] compilation terminated.
+[5.823s] gmake[2]: *** [CMakeFiles/test_motors.dir/build.make:76: CMakeFiles/test_motors.dir/src/test_motors.cpp.o] Error 1
+[5.824s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/test_motors.dir/all] Error 2
+[5.825s] gmake: *** [Makefile:146: all] Error 2

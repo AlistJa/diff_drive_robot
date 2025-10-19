@@ -1,0 +1,30 @@
+[0.058s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware
+[0.125s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.291s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.454s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.493s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.540s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.595s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.823s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[1.829s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.093s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.316s] -- Found rclcpp_lifecycle: 28.1.11 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[2.406s] -- Found hardware_interface: 4.35.0 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[3.235s] [31mCMake Error at CMakeLists.txt:14 (find_package):
+[3.235s]   By not providing "Finddynamixel_sdk.cmake" in CMAKE_MODULE_PATH this
+[3.235s]   project has asked CMake to find a package configuration file provided by
+[3.236s]   "dynamixel_sdk", but CMake did not find one.
+[3.236s] 
+[3.236s]   Could not find a package configuration file provided by "dynamixel_sdk"
+[3.237s]   with any of the following names:
+[3.237s] 
+[3.237s]     dynamixel_sdkConfig.cmake
+[3.238s]     dynamixel_sdk-config.cmake
+[3.238s] 
+[3.239s]   Add the installation prefix of "dynamixel_sdk" to CMAKE_PREFIX_PATH or set
+[3.240s]   "dynamixel_sdk_DIR" to a directory containing one of the above files.  If
+[3.240s]   "dynamixel_sdk" provides a separate development package or SDK, be sure it
+[3.241s]   has been installed.
+[3.241s] 
+[3.241s] [0m
+[3.242s] -- Configuring incomplete, errors occurred!

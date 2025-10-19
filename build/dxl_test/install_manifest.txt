@@ -1,0 +1,16 @@
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/lib/dxl_test/test_motors
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/package_run_dependencies/dxl_test
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/parent_prefix_path/dxl_test
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/ament_prefix_path.sh
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/ament_prefix_path.dsv
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/path.sh
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/environment/path.dsv
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.bash
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.sh
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.zsh
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/local_setup.dsv
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.dsv
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/ament_index/resource_index/packages/dxl_test
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/cmake/dxl_testConfig.cmake
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/cmake/dxl_testConfig-version.cmake
+/home/JT/projects/diff_dr_robot_ws/install/dxl_test/share/dxl_test/package.xml

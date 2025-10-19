@@ -1,0 +1,29 @@
+[0.087s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/dxl_test -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/dxl_test
+[0.679s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[2.399s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[2.646s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[2.697s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[2.765s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[2.842s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[3.157s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[3.168s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[3.506s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[3.988s] [31mCMake Error at CMakeLists.txt:11 (find_package):
+[3.989s]   By not providing "Finddynamixel_sdk.cmake" in CMAKE_MODULE_PATH this
+[3.989s]   project has asked CMake to find a package configuration file provided by
+[3.990s]   "dynamixel_sdk", but CMake did not find one.
+[3.990s] 
+[3.990s]   Could not find a package configuration file provided by "dynamixel_sdk"
+[3.991s]   with any of the following names:
+[3.991s] 
+[3.992s]     dynamixel_sdkConfig.cmake
+[3.992s]     dynamixel_sdk-config.cmake
+[3.993s] 
+[3.994s]   Add the installation prefix of "dynamixel_sdk" to CMAKE_PREFIX_PATH or set
+[3.994s]   "dynamixel_sdk_DIR" to a directory containing one of the above files.  If
+[3.995s]   "dynamixel_sdk" provides a separate development package or SDK, be sure it
+[3.996s]   has been installed.
+[3.996s] 
+[3.997s] [0m
+[3.997s] -- Configuring incomplete, errors occurred!
+[4.030s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/dxl_test' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/dxl_test -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/dxl_test

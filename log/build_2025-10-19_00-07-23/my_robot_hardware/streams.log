@@ -1,0 +1,10 @@
+[0.067s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4
+[0.534s] [ 33%] [32mBuilding CXX object CMakeFiles/my_robot_hardware.dir/src/gpio_device.cpp.o[0m
+[2.754s] [01m[K/home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware/src/gpio_device.cpp:4:10:[m[K [01;31m[Kfatal error: [m[Kgpio_device.hpp: No such file or directory
+[2.755s]     4 | #include [01;31m[K"gpio_device.hpp"[m[K
+[2.755s]       |          [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[2.756s] compilation terminated.
+[2.761s] gmake[2]: *** [CMakeFiles/my_robot_hardware.dir/build.make:90: CMakeFiles/my_robot_hardware.dir/src/gpio_device.cpp.o] Error 1
+[2.763s] gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/my_robot_hardware.dir/all] Error 2
+[2.763s] gmake: *** [Makefile:146: all] Error 2
+[2.771s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake --build /home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware -- -j4 -l4

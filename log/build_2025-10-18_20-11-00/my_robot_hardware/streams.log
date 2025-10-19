@@ -1,0 +1,21 @@
+[0.070s] Invoking command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware
+[0.145s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[1.512s] -- Found rclcpp: 28.1.11 (/opt/ros/jazzy/share/rclcpp/cmake)
+[1.675s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[1.724s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[1.785s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.860s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[2.146s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[2.158s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[2.422s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[2.653s] -- Found rclcpp_lifecycle: 28.1.11 (/opt/ros/jazzy/share/rclcpp_lifecycle/cmake)
+[2.762s] -- Found hardware_interface: 4.35.0 (/opt/ros/jazzy/share/hardware_interface/cmake)
+[3.648s] [31mCMake Error at /opt/ros/jazzy/share/ament_cmake_target_dependencies/cmake/ament_target_dependencies.cmake:77 (message):
+[3.648s]   ament_target_dependencies() the passed package name 'dynamixel_sdk' was not
+[3.649s]   found before
+[3.649s] Call Stack (most recent call first):
+[3.650s]   CMakeLists.txt:25 (ament_target_dependencies)
+[3.651s] 
+[3.651s] [0m
+[3.651s] -- Configuring incomplete, errors occurred!
+[3.692s] Invoked command in '/home/JT/projects/diff_dr_robot_ws/build/my_robot_hardware' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy /usr/bin/cmake /home/JT/projects/diff_dr_robot_ws/src/my_robot_hardware -DCMAKE_INSTALL_PREFIX=/home/JT/projects/diff_dr_robot_ws/install/my_robot_hardware
